@@ -1,5 +1,5 @@
 int add(int a, int b) {
-  return (a + b + mod) % mod;
+  return (1ll * a + b + mod) % mod;
 }
 int mult(int a, int b) {
   return 1ll * (a % mod) * (b % mod) % mod;
