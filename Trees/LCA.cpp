@@ -42,4 +42,7 @@ struct LCA {
     }
     return anc[u][0];
   }
+  int dist(int u, int v) {
+    return dep[u] + dep[v] - 2 * dep[lca(u, v)];
+  }
 };

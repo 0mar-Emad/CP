@@ -68,6 +68,9 @@ struct LCA {
     int l = lca(u, v);
     return merge(get(u, dep[u] - dep[l]), get(v, dep[v] - dep[l]));
   }
+  int dist(int u, int v) {
+    return dep[u] + dep[v] - 2 * dep[lca(u, v)];
+  }
 };
 inline Edge merge(const Edge &a, const Edge &b) {
   // merge logic
